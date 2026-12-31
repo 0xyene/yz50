@@ -1,5 +1,7 @@
 # YZ50 — Week 11
 
+Walkthrough video (in Turkish): https://youtu.be/LPhCgg7oP48
+
 Assignment solutions for YZ50.
 
 Part 2 of reproducing GPT-2 (124M), following Karpathy's "Let's reproduce GPT-2 (124M)" from 1:02:00 to 2:46:52.

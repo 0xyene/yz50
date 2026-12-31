@@ -1,5 +1,7 @@
 # YZ50 — Week 9
 
+Walkthrough video (in Turkish): https://youtu.be/_VgR1pxZtyI
+
 Assignment solutions for YZ50.
 
 Building a GPT tokenizer from scratch, following Karpathy's "Let's build the GPT

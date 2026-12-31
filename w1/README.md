@@ -1,6 +1,6 @@
 # YZ50 — Week 1
 
-Walkthrough video (in Turkish): https://youtu.be/WTg14e3sVxQ
+Walkthrough video (in Turkish): https://youtu.be/xfeZc2wgHco
 
 Assignment solutions for YZ50.
 

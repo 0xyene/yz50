@@ -1,5 +1,7 @@
 # YZ50 — Week 10
 
+Walkthrough video (in Turkish): https://youtu.be/lTQWbEj1uM8
+
 Assignment solutions for YZ50.
 
 Part 1 of reproducing GPT-2 (124M), following the first hour of Karpathy's "Let's reproduce
